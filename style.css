@@ -14,8 +14,8 @@
   --amber-d:#9A5B0B;  /* accent for text on light (AA) */
   --sky:#DCE6F2;
   --line:#E2DDD2;
-  --head:"Cairo", system-ui, sans-serif;
-  --body:"Amiri", "Times New Roman", serif;
+  --head:"Times New Roman", Times, serif;
+  --body:"Times New Roman", Times, serif;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
